@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Khan Bro Mobile Repairing Centre</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;margin:0;background:#f4f4f4;text-align:center;}
+header{background:black;color:white;padding:20px;}
+.section{padding:30px;}
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;
+padding:15px 20px;border-radius:50px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Khan Bro Mobile Repairing Centre</h1>
+<p>Software Backend Support For Shopkeepers</p>
+</header>
+
+<div class="section">
+<h2>Our Services</h2>
+<p>FRP Unlock</p>
+<p>UFS Programming</p>
+<p>EMMC Repair</p>
+<p>Dead Boot Repair</p>
+</div>
+
+<div class="section">
+<h2>Location</h2>
+<p>Jaitpur Khadda Colony</p>
+<p>📞 9458546459</p>
+</div>
+
+<a class="whatsapp" href="https://wa.me/918700987984" target="_blank">
+WhatsApp Chat
+</a>
+
+</body>
+</html>
